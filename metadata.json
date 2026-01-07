@@ -1,0 +1,8 @@
+{
+  "name": "Degacog360 Healthcare Platform",
+  "description": "A high-end, glassmorphism-themed hospital management system foundation featuring role-based access control for 9 distinct healthcare personas, built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
